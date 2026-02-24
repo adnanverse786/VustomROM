@@ -1,0 +1,13 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="open_space"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_media_play"
+        android:shortcutShortLabel="Game Space"
+        android:shortcutLongLabel="Open Dex Game Space">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.dexos.gamespace"
+            android:targetClass="com.dexos.gamespace.GameSpaceActivity" />
+    </shortcut>
+</shortcuts>

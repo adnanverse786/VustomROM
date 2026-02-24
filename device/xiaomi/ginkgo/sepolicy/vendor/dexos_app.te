@@ -1,0 +1,5 @@
+type dexos_app, domain;
+type dexos_app_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(dexos_app)
+allow dexos_app app_data_file:dir create_dir_perms;
+allow dexos_app app_data_file:file create_file_perms;

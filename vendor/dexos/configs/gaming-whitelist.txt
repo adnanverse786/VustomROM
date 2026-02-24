@@ -1,0 +1,5 @@
+com.dts.freefireth
+com.tencent.ig
+com.activision.callofduty.shooter
+com.mobile.legends
+com.mojang.minecraftpe

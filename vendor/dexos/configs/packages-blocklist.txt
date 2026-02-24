@@ -1,0 +1,3 @@
+com.android.egg
+com.google.android.tips
+com.google.android.apps.magazines

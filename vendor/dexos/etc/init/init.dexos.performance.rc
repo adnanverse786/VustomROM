@@ -1,0 +1,8 @@
+service dexos-gamed /vendor/bin/sh /vendor/bin/dexos_gamed
+    class main
+    user root
+    group root system
+    oneshot
+
+on property:persist.dexos.gamespace.enable=1
+    start dexos-gamed

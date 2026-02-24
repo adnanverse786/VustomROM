@@ -1,0 +1,6 @@
+{
+  "PowerHints": {
+    "SUSTAINED_PERFORMANCE": {"cpuBoost": 20, "gpuBoost": 15},
+    "INTERACTION": {"durationMs": 120, "cpuBoost": 10}
+  }
+}

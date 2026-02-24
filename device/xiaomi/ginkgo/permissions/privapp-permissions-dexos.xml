@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <privapp-permissions package="com.dexos.shutter">
+        <permission name="android.permission.CAMERA" />
+    </privapp-permissions>
+    <privapp-permissions package="com.dexos.gamespace">
+        <permission name="android.permission.PACKAGE_USAGE_STATS" />
+    </privapp-permissions>
+</permissions>

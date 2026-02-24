@@ -1,0 +1,3 @@
+#!/system/bin/sh
+setprop persist.dexos.gamespace.active 1
+setprop vendor.powerhal.state GAMING

@@ -1,0 +1,4 @@
+# Device-side performance flags
+ro.vendor.powerhal.init=1
+persist.vendor.perf.gaming_hint=1
+persist.vendor.gpu.frame_pacing=1
