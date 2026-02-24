@@ -1,0 +1,2 @@
+/vendor/bin/dexos_gamed\s+u:object_r:dexos_app_exec:s0
+/vendor/etc/init/init.dexos.performance.rc\s+u:object_r:vendor_configs_file:s0

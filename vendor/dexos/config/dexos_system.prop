@@ -1,0 +1,18 @@
+# DexOS lightweight + gaming defaults
+ro.dexos.name=DexOS
+ro.dexos.version=11.0
+ro.dexos.feature.shutter=true
+ro.dexos.feature.gamespace=true
+
+# zygote/app startup tuning
+dalvik.vm.heapstartsize=16m
+dalvik.vm.heapgrowthlimit=192m
+dalvik.vm.heapsize=512m
+dalvik.vm.heaptargetutilization=0.65
+dalvik.vm.heapminfree=8m
+dalvik.vm.heapmaxfree=32m
+
+# UI + render path for consistency
+debug.sf.latch_unsignaled=1
+persist.sys.sf.color_saturation=1.0
+ro.min_pointer_dur=8

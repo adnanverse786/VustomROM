@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Dex Game Space</string>
+    <string name="no_games">No games detected yet. Install games to list them here.</string>
+</resources>

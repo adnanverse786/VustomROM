@@ -1,0 +1,16 @@
+on post-fs-data
+    # DexOS memory profile: prioritize active game process and stable frame times
+    write /proc/sys/vm/swappiness 20
+    write /proc/sys/vm/dirty_ratio 15
+    write /proc/sys/vm/dirty_background_ratio 5
+    write /proc/sys/vm/vfs_cache_pressure 60
+
+    # Keep launcher + system UI responsive while gaming
+    write /dev/stune/top-app/schedtune.boost 25
+    write /dev/stune/foreground/schedtune.boost 10
+
+on property:sys.boot_completed=1
+    # Disable heavy transition scales for snappier UX
+    setprop persist.sys.window_animation_scale 0.85
+    setprop persist.sys.transition_animation_scale 0.85
+    setprop persist.sys.animator_duration_scale 0.85

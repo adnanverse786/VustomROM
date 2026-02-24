@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Dex Shutter</string>
+    <string name="quick_capture_opened">Quick Capture opened</string>
+    <string name="no_camera_app">No camera app available</string>
+</resources>

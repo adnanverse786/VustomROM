@@ -1,0 +1,2 @@
+ro.dexos.            u:object_r:vendor_default_prop:s0
+persist.dexos.       u:object_r:vendor_default_prop:s0

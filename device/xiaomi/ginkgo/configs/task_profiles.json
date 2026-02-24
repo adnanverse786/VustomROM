@@ -1,0 +1,11 @@
+{
+  "Profiles": [
+    {
+      "Name": "DexGameBoost",
+      "Actions": [
+        {"Name": "JoinCgroup", "Params": {"Controller": "cpuset", "Path": "top-app"}},
+        {"Name": "SetTimerSlack", "Params": {"Slack": "50000"}}
+      ]
+    }
+  ]
+}

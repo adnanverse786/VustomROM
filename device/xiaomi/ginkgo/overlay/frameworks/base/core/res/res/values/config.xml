@@ -1,0 +1,6 @@
+<resources>
+    <bool name="config_avoidGfxAccel">false</bool>
+    <bool name="config_supportDoubleTapWake">true</bool>
+    <integer name="config_defaultPeakRefreshRate">60</integer>
+    <integer name="config_defaultRefreshRate">60</integer>
+</resources>
